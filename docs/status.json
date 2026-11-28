@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-27T18:59:05Z",
+  "ranAt": "2026-11-28T17:32:55Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,25 +12,25 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 12,
-    "finance": 18
+    "tech": 13,
+    "finance": 17
   },
   "byRegion": {
-    "fr": 8,
+    "fr": 10,
     "en": 8,
     "es": 5,
-    "in": 5,
+    "in": 3,
     "cn": 4
   },
   "quality": {
-    "fixed": 4,
+    "fixed": 0,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 8,
+  "calls": 17,
   "apiCalls": {
-    "gemini-flash-latest": 28,
-    "gemini-flash-lite-latest": 8
+    "gemini-flash-latest": 43,
+    "gemini-flash-lite-latest": 21
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
@@ -52,7 +52,7 @@
     "gemini-2.5-flash-lite",
     "gemini-2.5-flash"
   ],
-  "totalCards": 183,
+  "totalCards": 178,
   "translated": {
     "en": 30,
     "es": 30,
@@ -66,10 +66,19 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 371,
-    "finance": 221
+    "tech": 353,
+    "finance": 190
   },
   "errors": [
-    "réponse invalide (Cointelegraph) : {\"i\": 1, \"title\": \"Binance prepare le lancement d'actions tokenisees\", \"fact\": \"La plateforme Binance recrute pour developper des produits d'actions tokenisees "
+    "réponse invalide (Inc42) : {\"i\": 1, \"title\": \"Bientot des avertissements sur les snacks sains\", \"fact\": \"Les marques de snacks vendus comme sains pourraient bientot afficher des avertisse",
+    "réponse invalide (YourStory) : {\"i\": 2, \"title\": \"Delhivery reclame des indemnites apres un rachat\", \"fact\": \"L'entreprise de logistique Delhivery engage une procedure d'arbitrage contre les ",
+    "réponse invalide (ET Tech) : {\"i\": 3, \"title\": \"WhatsApp integre l'achat de cartes eSIM\", \"fact\": \"L'application WhatsApp permet bientot a ses utilisateurs d'acheter des cartes eSIM directe",
+    "réponse invalide (IT Home) : {\"i\": 4, \"title\": \"Lancement mouvementé pour la nouvelle marque Huawei\", \"fact\": \"Le responsable de la nouvelle marque de smartphones Huawei a repondu aux rumeu",
+    "réponse invalide (cnBeta) : {\"i\": 5, \"title\": \"Strategie durable de TSMC sur les puces avancees\", \"fact\": \"TSMC annonce une feuille de route selon laquelle la majorite des fabricants de pu",
+    "réponse invalide (Tech Xplore) : {\"i\": 7, \"title\": \"Les limites physiques des data centers spatiaux\", \"fact\": \"Un chercheur de la Nasa met en garde contre la faisabilite economique et physique ",
+    "réponse invalide (The Verge) : {\"i\": 8, \"title\": \"Kodak lance une mini camera retro en porte-cles\", \"fact\": \"La marque Kodak commercialise un petit appareil photo numerique de poche en forme ",
+    "réponse invalide (Presse-citron) : {\"i\": 9, \"title\": \"L'impact des mega data centers sur le quotidien\", \"fact\": \"L'implantation de nouveaux data centers en France se multiplie pour repondre aux b",
+    "réponse invalide (Frandroid) : {\"i\": 11, \"title\": \"TikTok se prepare aux fausses informations par IA\", \"fact\": \"La plateforme TikTok a detaille ses mesures pour lutter contre les contenus man",
+    "réponse invalide (01net) : {\"i\": 12, \"title\": \"Alerte sur une fuite massive de mots de passe\", \"fact\": \"Un chercheur en securite informatique met en garde les internautes francais suite a"
   ]
 }
