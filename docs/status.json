@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-28T17:32:55Z",
+  "ranAt": "2026-11-29T17:51:26Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,31 +12,32 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 13,
-    "finance": 17
+    "tech": 6,
+    "finance": 24
   },
   "byRegion": {
-    "fr": 10,
-    "en": 8,
-    "es": 5,
-    "in": 3,
-    "cn": 4
+    "fr": 13,
+    "en": 4,
+    "es": 3,
+    "in": 5,
+    "cn": 5
   },
   "quality": {
-    "fixed": 0,
+    "fixed": 1,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 17,
+  "calls": 9,
   "apiCalls": {
-    "gemini-flash-latest": 43,
+    "gemini-flash-latest": 37,
     "gemini-flash-lite-latest": 21
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
-    "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+    "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-flash-lite-latest": "JSONDecodeError: Expecting ',' delimiter: line 32 column 11684 (char 13321)"
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -56,29 +57,22 @@
   "translated": {
     "en": 30,
     "es": 30,
-    "hi": 30,
+    "hi": 29,
     "zh": 30
   },
   "untranslated": {
     "en": 0,
     "es": 0,
-    "hi": 0,
+    "hi": 1,
     "zh": 0
   },
   "candidates": {
-    "tech": 353,
-    "finance": 190
+    "tech": 289,
+    "finance": 112
   },
   "errors": [
-    "réponse invalide (Inc42) : {\"i\": 1, \"title\": \"Bientot des avertissements sur les snacks sains\", \"fact\": \"Les marques de snacks vendus comme sains pourraient bientot afficher des avertisse",
-    "réponse invalide (YourStory) : {\"i\": 2, \"title\": \"Delhivery reclame des indemnites apres un rachat\", \"fact\": \"L'entreprise de logistique Delhivery engage une procedure d'arbitrage contre les ",
-    "réponse invalide (ET Tech) : {\"i\": 3, \"title\": \"WhatsApp integre l'achat de cartes eSIM\", \"fact\": \"L'application WhatsApp permet bientot a ses utilisateurs d'acheter des cartes eSIM directe",
-    "réponse invalide (IT Home) : {\"i\": 4, \"title\": \"Lancement mouvementé pour la nouvelle marque Huawei\", \"fact\": \"Le responsable de la nouvelle marque de smartphones Huawei a repondu aux rumeu",
-    "réponse invalide (cnBeta) : {\"i\": 5, \"title\": \"Strategie durable de TSMC sur les puces avancees\", \"fact\": \"TSMC annonce une feuille de route selon laquelle la majorite des fabricants de pu",
-    "réponse invalide (Tech Xplore) : {\"i\": 7, \"title\": \"Les limites physiques des data centers spatiaux\", \"fact\": \"Un chercheur de la Nasa met en garde contre la faisabilite economique et physique ",
-    "réponse invalide (The Verge) : {\"i\": 8, \"title\": \"Kodak lance une mini camera retro en porte-cles\", \"fact\": \"La marque Kodak commercialise un petit appareil photo numerique de poche en forme ",
-    "réponse invalide (Presse-citron) : {\"i\": 9, \"title\": \"L'impact des mega data centers sur le quotidien\", \"fact\": \"L'implantation de nouveaux data centers en France se multiplie pour repondre aux b",
-    "réponse invalide (Frandroid) : {\"i\": 11, \"title\": \"TikTok se prepare aux fausses informations par IA\", \"fact\": \"La plateforme TikTok a detaille ses mesures pour lutter contre les contenus man",
-    "réponse invalide (01net) : {\"i\": 12, \"title\": \"Alerte sur une fuite massive de mots de passe\", \"fact\": \"Un chercheur en securite informatique met en garde les internautes francais suite a"
+    "réponse invalide (Challenges) : {\"i\": 3, \"title\": \"Ofelia mise sur l'humain pour encadrer l'IA en entreprise\", \"fact\": \"L'éditeur français Ofelia privilégie un modèle hybride associant les pro",
+    "réponse invalide (Wallstreetcn) : {\"i\": 5, \"title\": \"Agenda macroeconomique chargee entre Etats-Unis et Asie\", \"fact\": \"La publication du rapport sur l'emploi americain et l'audition de Nvidia a",
+    "réponse invalide (Cointelegraph) : {\"i\": 6, \"title\": \"Google envisage de louer des capacites a SpaceX\", \"fact\": \"Google exprime son interet pour louer davantage de puissance de calcul aupres de S"
   ]
 }
