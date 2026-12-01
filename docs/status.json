@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-30T22:35:43Z",
+  "ranAt": "2026-12-01T05:48:58Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -10,17 +10,17 @@
     "gemini-3.6-flash",
     "gemini-3.5-flash-lite"
   ],
-  "newCards": 30,
+  "newCards": 28,
   "byTopic": {
-    "tech": 13,
-    "finance": 17
+    "tech": 14,
+    "finance": 14
   },
   "byRegion": {
-    "fr": 8,
+    "fr": 6,
     "en": 8,
-    "es": 5,
+    "es": 4,
     "in": 5,
-    "cn": 4
+    "cn": 5
   },
   "quality": {
     "fixed": 0,
@@ -29,15 +29,14 @@
   },
   "calls": 18,
   "apiCalls": {
-    "gemini-flash-latest": 50,
-    "gemini-flash-lite-latest": 30
+    "gemini-flash-latest": 33,
+    "gemini-flash-lite-latest": 27
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
-    "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "JSONDecodeError: Expecting property name enclosed in double quotes: line 161 column 5 (char 4248)"
+    "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -53,12 +52,12 @@
     "gemini-2.5-flash-lite",
     "gemini-2.5-flash"
   ],
-  "totalCards": 187,
+  "totalCards": 200,
   "translated": {
-    "en": 30,
-    "es": 30,
-    "hi": 31,
-    "zh": 30
+    "en": 28,
+    "es": 28,
+    "hi": 28,
+    "zh": 28
   },
   "untranslated": {
     "en": 0,
@@ -67,21 +66,16 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 400,
-    "finance": 183
+    "tech": 341,
+    "finance": 187
   },
   "errors": [
-    "réponse invalide (Tech Xplore) : {\"i\": 1, \"title\": \"Biotech thermoactive pour peaux matures et ridees\", \"fact\": \"Une innovation biotechnologique activee par la chaleur permet de mouler des capt",
-    "réponse invalide (Numerama) : {\"i\": 4, \"title\": \"Dario Amodei detaille cinq principes pour encadrer l'IA\", \"fact\": \"Le patron d'Anthropic propose cinq principes directeurs pour une loi regle",
-    "réponse invalide (Frandroid) : {\"i\": 5, \"title\": \"Vitesse d'execution inegale pour les IA sur smartphone\", \"fact\": \"Malgre l'utilisation d'une meme intelligence artificielle locale, l'iPhone ",
-    "réponse invalide (Ars Technica) : {\"i\": 7, \"title\": \"Annulation du Steam Next Fest en fevrier par Valve\", \"fact\": \"La plateforme Valve annule le prochain evenement Steam Next Fest en raison d'un",
-    "réponse invalide (Xataka) : {\"i\": 10, \"title\": \"GAC presente une batterie resistante aux grenades\", \"fact\": \"Le fabricant chinois GAC a presente une batterie de voiture electrique capable ",
-    "réponse invalide (Genbeta) : {\"i\": 11, \"title\": \"Une biere sans alcool qui imite les effets de la sociabilite\", \"fact\": \"Une equipe dirigeue par un neuropsicofarmacologue a mis au point une",
-    "réponse invalide (YourStory) : {\"i\": 2, \"subject\": \"Fintech\", \"title\": \"Enquete contre Aspora et Dodo Payments pour crypto\", \"fact\": \"Les plateformes de technologie financiere Aspora et Dodo ",
-    "réponse invalide (ET Tech) : {\"i\": 3, \"subject\": \"Cybersécurité\", \"title\": \"Google nie tout lien entre IA et des comptes desactives\", \"fact\": \"Google a indique qu'une desactivation temporai",
-    "réponse invalide (IT Home) : {\"i\": 4, \"subject\": \"Big Tech\", \"title\": \"Huawei lance ses premiers ordinateurs sous HarmonyOS\", \"fact\": \"Huawei a commercialise ses premiers ordinateurs de bur",
-    "réponse invalide (cnBeta) : {\"i\": 5, \"subject\": \"IA\", \"title\": \"Google recule sur l'utilisation de l'historique web\", \"fact\": \"Google a renonce a sa politique permettant d'utiliser l'histo",
-    "réponse invalide (Tech Xplore) : {\"i\": 7, \"subject\": \"Startups\", \"title\": \"Nouvelle methode de traitement pour batteries lithium-ion\", \"fact\": \"Des chercheurs ont mis au point une strategie de ",
-    "réponse invalide (The Verge) : {\"i\": 8, \"subject\": \"Cybersécurité\", \"title\": \"Fuite de donnees au College Board avec l'aide d'une IA\", \"fact\": \"Le College Board a subi une violation de donnee"
+    "réponse invalide (Tech Xplore) : {\"i\": 1, \"title\": \"Des centres de donnees orbitaux en IA\", \"fact\": \"Une etude de la NASA analyse la faisabilite economique de centres de donnees orbitaux dedies",
+    "réponse invalide (Frandroid) : {\"i\": 5, \"title\": \"Des versions d'iOS installees sur un iPod nano\", \"fact\": \"Un developpeur est parvenu a faire fonctionner des versions d'iOS sur un baladeur i",
+    "réponse invalide (01net) : {\"i\": 6, \"title\": \"Ameliorations photo pour le Samsung Galaxy S27 Ultra\", \"fact\": \"Le futur smartphone Samsung Galaxy S27 Ultra pourrait integrer des avancees m",
+    "réponse invalide (Engadget) : {\"i\": 8, \"title\": \"Optimiser l'autonomie du Mac grace au navigateur\", \"fact\": \"Apple met en avant l'impact positif de son navigateur Safari sur la duree de vie ",
+    "réponse invalide (Inc42) : {\"i\": 12, \"title\": \"Levee de fonds pour la startup NeuralGarage\", \"fact\": \"La jeune pousse NeuralGarage a leve trois millions de dollars lors d'un tour de table",
+    "réponse invalide (Xataka) : {\"i\": 2, \"title\": \"Obsidian integre des agents IA pour gerer ses notes\", \"fact\": \"L'application de notes Obsidian permet desormais de connecter des agents intel",
+    "réponse invalide (Xataka) : {\"i\": 2, \"title\": \"Comite d'experts contre les risques cryptographiques de l'IA\", \"fact\": \"Vingt et un experts en cryptographie ont fonde un comite de crise pou"
   ]
 }
