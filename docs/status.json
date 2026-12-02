@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-01T05:48:58Z",
+  "ranAt": "2026-12-02T06:55:45Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -10,27 +10,27 @@
     "gemini-3.6-flash",
     "gemini-3.5-flash-lite"
   ],
-  "newCards": 28,
+  "newCards": 30,
   "byTopic": {
-    "tech": 14,
-    "finance": 14
+    "tech": 11,
+    "finance": 19
   },
   "byRegion": {
-    "fr": 6,
+    "fr": 10,
     "en": 8,
-    "es": 4,
-    "in": 5,
-    "cn": 5
+    "es": 5,
+    "in": 4,
+    "cn": 3
   },
   "quality": {
     "fixed": 0,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 18,
+  "calls": 12,
   "apiCalls": {
-    "gemini-flash-latest": 33,
-    "gemini-flash-lite-latest": 27
+    "gemini-flash-latest": 39,
+    "gemini-flash-lite-latest": 22
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
@@ -54,10 +54,10 @@
   ],
   "totalCards": 200,
   "translated": {
-    "en": 28,
-    "es": 28,
-    "hi": 28,
-    "zh": 28
+    "en": 30,
+    "es": 30,
+    "hi": 30,
+    "zh": 30
   },
   "untranslated": {
     "en": 0,
@@ -66,16 +66,13 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 341,
-    "finance": 187
+    "tech": 435,
+    "finance": 202
   },
   "errors": [
-    "réponse invalide (Tech Xplore) : {\"i\": 1, \"title\": \"Des centres de donnees orbitaux en IA\", \"fact\": \"Une etude de la NASA analyse la faisabilite economique de centres de donnees orbitaux dedies",
-    "réponse invalide (Frandroid) : {\"i\": 5, \"title\": \"Des versions d'iOS installees sur un iPod nano\", \"fact\": \"Un developpeur est parvenu a faire fonctionner des versions d'iOS sur un baladeur i",
-    "réponse invalide (01net) : {\"i\": 6, \"title\": \"Ameliorations photo pour le Samsung Galaxy S27 Ultra\", \"fact\": \"Le futur smartphone Samsung Galaxy S27 Ultra pourrait integrer des avancees m",
-    "réponse invalide (Engadget) : {\"i\": 8, \"title\": \"Optimiser l'autonomie du Mac grace au navigateur\", \"fact\": \"Apple met en avant l'impact positif de son navigateur Safari sur la duree de vie ",
-    "réponse invalide (Inc42) : {\"i\": 12, \"title\": \"Levee de fonds pour la startup NeuralGarage\", \"fact\": \"La jeune pousse NeuralGarage a leve trois millions de dollars lors d'un tour de table",
-    "réponse invalide (Xataka) : {\"i\": 2, \"title\": \"Obsidian integre des agents IA pour gerer ses notes\", \"fact\": \"L'application de notes Obsidian permet desormais de connecter des agents intel",
-    "réponse invalide (Xataka) : {\"i\": 2, \"title\": \"Comite d'experts contre les risques cryptographiques de l'IA\", \"fact\": \"Vingt et un experts en cryptographie ont fonde un comite de crise pou"
+    "réponse invalide (CNBC) : {\"i\": 1, \"title\": \"Ford arrete sa production automobile en Allemagne\", \"fact\": \"Le constructeur automobile Ford met fin a la production de vehicules dans son us",
+    "réponse invalide (RBI) : {\"i\": 3, \"title\": \"Deficit courant de l'Inde au second trimestre 2026\", \"fact\": \"Le deficit des comptes courants de l'Inde s'est etabli a 19,2 milliards de doll",
+    "réponse invalide (Cointelegraph) : {\"i\": 1, \"title\": \"Deces de l'investisseur Warren Buffett a l'age de 96 ans\", \"fact\": \"Warren Buffett, celebre investisseur et figure historique de Berkshire Ha",
+    "réponse invalide (Cointelegraph) : {\"i\": 1, \"skip\": false, \"title\": \"Incertitude sur les regles des stablecoins aux USA\", \"fact\": \"La reserve federale americaine craint de ne pas finaliser ses re"
   ]
 }
