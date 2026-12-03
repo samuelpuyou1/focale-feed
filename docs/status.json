@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-02T06:55:45Z",
+  "ranAt": "2026-12-03T11:36:41Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -10,33 +10,34 @@
     "gemini-3.6-flash",
     "gemini-3.5-flash-lite"
   ],
-  "newCards": 30,
+  "newCards": 24,
   "byTopic": {
-    "tech": 11,
-    "finance": 19
+    "tech": 13,
+    "finance": 11
   },
   "byRegion": {
-    "fr": 10,
+    "fr": 6,
     "en": 8,
-    "es": 5,
-    "in": 4,
-    "cn": 3
+    "es": 2,
+    "in": 2,
+    "cn": 6
   },
   "quality": {
-    "fixed": 0,
+    "fixed": 2,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 12,
+  "calls": 11,
   "apiCalls": {
-    "gemini-flash-latest": 39,
+    "gemini-flash-latest": 38,
     "gemini-flash-lite-latest": 22
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
-    "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+    "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-flash-lite-latest": "JSONDecodeError: Expecting property name enclosed in double quotes: line 74 column 5 (char 3703)"
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -54,10 +55,10 @@
   ],
   "totalCards": 200,
   "translated": {
-    "en": 30,
-    "es": 30,
-    "hi": 30,
-    "zh": 30
+    "en": 24,
+    "es": 24,
+    "hi": 24,
+    "zh": 24
   },
   "untranslated": {
     "en": 0,
@@ -66,13 +67,10 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 435,
-    "finance": 202
+    "tech": 484,
+    "finance": 212
   },
   "errors": [
-    "réponse invalide (CNBC) : {\"i\": 1, \"title\": \"Ford arrete sa production automobile en Allemagne\", \"fact\": \"Le constructeur automobile Ford met fin a la production de vehicules dans son us",
-    "réponse invalide (RBI) : {\"i\": 3, \"title\": \"Deficit courant de l'Inde au second trimestre 2026\", \"fact\": \"Le deficit des comptes courants de l'Inde s'est etabli a 19,2 milliards de doll",
-    "réponse invalide (Cointelegraph) : {\"i\": 1, \"title\": \"Deces de l'investisseur Warren Buffett a l'age de 96 ans\", \"fact\": \"Warren Buffett, celebre investisseur et figure historique de Berkshire Ha",
-    "réponse invalide (Cointelegraph) : {\"i\": 1, \"skip\": false, \"title\": \"Incertitude sur les regles des stablecoins aux USA\", \"fact\": \"La reserve federale americaine craint de ne pas finaliser ses re"
+    "réponse invalide (cnBeta) : {\"i\": 5, \"title\": \"Une police et une extension pour contrer l'IA\", \"fact\": \"L'université RMIT en Australie a créé une police de caractères et une extension Chro"
   ]
 }
