@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-03T11:36:41Z",
+  "ranAt": "2026-12-04T17:58:12Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -10,34 +10,47 @@
     "gemini-3.6-flash",
     "gemini-3.5-flash-lite"
   ],
-  "newCards": 24,
+  "newCards": 30,
   "byTopic": {
-    "tech": 13,
-    "finance": 11
+    "tech": 10,
+    "finance": 20
   },
   "byRegion": {
-    "fr": 6,
+    "fr": 8,
     "en": 8,
-    "es": 2,
-    "in": 2,
-    "cn": 6
+    "es": 5,
+    "in": 5,
+    "cn": 4
   },
   "quality": {
-    "fixed": 2,
+    "fixed": 0,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 11,
+  "calls": 9,
   "apiCalls": {
-    "gemini-flash-latest": 38,
-    "gemini-flash-lite-latest": 22
+    "gemini-flash-latest": 33,
+    "gemini-flash-lite-latest": 16,
+    "gemini-omni-1.2-flash": 1,
+    "gemini-omni-1.1-flash": 1,
+    "gemini-3.8-flash": 1,
+    "gemini-3.7-flash": 1,
+    "gemini-3.6-flash": 1
   },
   "quotaErrors": {
-    "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
+    "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20",
+    "gemini-omni-1.2-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 0",
+    "gemini-omni-1.1-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 0",
+    "gemini-3.8-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20",
+    "gemini-3.7-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
     "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "JSONDecodeError: Expecting property name enclosed in double quotes: line 74 column 5 (char 3703)"
+    "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "gemini-omni-1.2-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-omni-1.1-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-3.8-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-3.7-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -55,10 +68,10 @@
   ],
   "totalCards": 200,
   "translated": {
-    "en": 24,
-    "es": 24,
-    "hi": 24,
-    "zh": 24
+    "en": 30,
+    "es": 30,
+    "hi": 30,
+    "zh": 30
   },
   "untranslated": {
     "en": 0,
@@ -67,10 +80,8 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 484,
-    "finance": 212
+    "tech": 460,
+    "finance": 238
   },
-  "errors": [
-    "réponse invalide (cnBeta) : {\"i\": 5, \"title\": \"Une police et une extension pour contrer l'IA\", \"fact\": \"L'université RMIT en Australie a créé une police de caractères et une extension Chro"
-  ]
+  "errors": []
 }
