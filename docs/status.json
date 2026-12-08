@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-06T17:52:14Z",
+  "ranAt": "2026-12-08T04:25:34Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,32 +12,48 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 11,
-    "finance": 19
+    "tech": 16,
+    "finance": 14
   },
   "byRegion": {
-    "fr": 10,
-    "en": 8,
+    "fr": 9,
+    "en": 7,
     "es": 5,
-    "in": 3,
+    "in": 5,
     "cn": 4
   },
   "quality": {
-    "fixed": 0,
-    "rejected": 1,
+    "fixed": 1,
+    "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 11,
+  "calls": 9,
   "apiCalls": {
-    "gemini-flash-latest": 28,
-    "gemini-flash-lite-latest": 12
+    "gemini-flash-latest": 22,
+    "gemini-flash-lite-latest": 33,
+    "gemini-omni-1.2-flash": 1,
+    "gemini-omni-1.1-flash": 1,
+    "gemini-3.8-flash": 2,
+    "gemini-3.7-flash": 3,
+    "gemini-3.6-flash": 6,
+    "gemini-3.5-flash-lite": 4
   },
   "quotaErrors": {
+    "gemini-omni-1.2-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 0",
+    "gemini-omni-1.1-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 0",
+    "gemini-3.8-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20",
+    "gemini-3.7-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20",
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
     "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 1377 (char 1376)"
+    "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "gemini-omni-1.2-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-omni-1.1-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-3.8-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-3.7-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-3.6-flash": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "gemini-3.5-flash-lite": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -53,7 +69,7 @@
     "gemini-2.5-flash-lite",
     "gemini-2.5-flash"
   ],
-  "totalCards": 200,
+  "totalCards": 183,
   "translated": {
     "en": 30,
     "es": 30,
@@ -67,8 +83,16 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 316,
-    "finance": 90
+    "tech": 435,
+    "finance": 207
   },
-  "errors": []
+  "errors": [
+    "réponse invalide (El País Economía) : {\"i\": 2, \"fact\": \"Washington envisage des restrictions contre les opérateurs européens et britanniques en représailles à une décision de Bruxelles.\", \"whyItMatt",
+    "réponse invalide (RBI) : {\"i\": 3, \"fact\": \"La banque centrale indienne va mener une adjudication de pension à taux variable de 100 000 crores de roupies.\", \"whyItMatters\": \"Cette opérat",
+    "réponse invalide (Wallstreetcn) : {\"i\": 4, \"fact\": \"Les obligations de l'entreprise Oracle ont subi de fortes ventes, rapprochant leur risque de celui d'actifs spéculatifs.\", \"whyItMatters\": \"Le",
+    "réponse invalide (El País Economía) : {\"i\": 5, \"fact\": \"Le secteur technologique réclame au nouveau gouvernement des mesures pour simplifier la réglementation et financer l'intelligence artificielle",
+    "réponse invalide (RBI) : {\"i\": 6, \"fact\": \"Le gouvernement indien annonce l'émission d'un nouveau titre obligataire souverain d'une valeur de 34 000 crores de roupies.\", \"whyItMatters\":",
+    "réponse invalide (El País Economía) : {\"i\": 7, \"fact\": \"Le constructeur automobile Audi prévoit de supprimer 12 500 emplois supplémentaires en Allemagne.\", \"whyItMatters\": \"Cette restructuration s'a",
+    "réponse invalide (RBI) : {\"i\": 8, \"fact\": \"La banque centrale indienne précise les modalités de rachat anticipé pour une série d'obligations souveraines adossées à l'or.\", \"whyItMatters"
+  ]
 }
