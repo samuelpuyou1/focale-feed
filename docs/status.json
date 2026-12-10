@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-09T01:19:04Z",
+  "ranAt": "2026-12-10T00:05:10Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,8 +12,8 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 13,
-    "finance": 17
+    "tech": 14,
+    "finance": 16
   },
   "byRegion": {
     "fr": 8,
@@ -23,21 +23,21 @@
     "cn": 4
   },
   "quality": {
-    "fixed": 0,
+    "fixed": 2,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 9,
+  "calls": 10,
   "apiCalls": {
-    "gemini-flash-latest": 24,
-    "gemini-flash-lite-latest": 2
+    "gemini-flash-latest": 26,
+    "gemini-flash-lite-latest": 8
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
     "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "JSONDecodeError: Expecting ',' delimiter: line 1 column 749 (char 748)"
+    "gemini-flash-lite-latest": "JSONDecodeError: Expecting ',' delimiter: line 1 column 11425 (char 11424)"
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -53,22 +53,22 @@
     "gemini-2.5-flash-lite",
     "gemini-2.5-flash"
   ],
-  "totalCards": 196,
+  "totalCards": 200,
   "translated": {
     "en": 30,
     "es": 30,
     "hi": 30,
-    "zh": 21
+    "zh": 39
   },
   "untranslated": {
     "en": 0,
     "es": 0,
     "hi": 0,
-    "zh": 9
+    "zh": 0
   },
   "candidates": {
-    "tech": 421,
-    "finance": 197
+    "tech": 448,
+    "finance": 216
   },
   "errors": []
 }
