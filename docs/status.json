@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-10T00:05:10Z",
+  "ranAt": "2026-12-11T02:38:19Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,8 +12,8 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 14,
-    "finance": 16
+    "tech": 16,
+    "finance": 14
   },
   "byRegion": {
     "fr": 8,
@@ -23,13 +23,13 @@
     "cn": 4
   },
   "quality": {
-    "fixed": 2,
+    "fixed": 1,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 10,
+  "calls": 9,
   "apiCalls": {
-    "gemini-flash-latest": 26,
+    "gemini-flash-latest": 29,
     "gemini-flash-lite-latest": 8
   },
   "quotaErrors": {
@@ -37,7 +37,7 @@
   },
   "modelErrors": {
     "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "JSONDecodeError: Expecting ',' delimiter: line 1 column 11425 (char 11424)"
+    "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -58,7 +58,7 @@
     "en": 30,
     "es": 30,
     "hi": 30,
-    "zh": 39
+    "zh": 30
   },
   "untranslated": {
     "en": 0,
@@ -67,8 +67,8 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 448,
-    "finance": 216
+    "tech": 451,
+    "finance": 219
   },
   "errors": []
 }
