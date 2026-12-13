@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-12T02:29:01Z",
+  "ranAt": "2026-12-13T01:10:53Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,42 +12,32 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 15,
-    "finance": 15
+    "tech": 14,
+    "finance": 16
   },
   "byRegion": {
-    "fr": 9,
+    "fr": 8,
     "en": 8,
-    "es": 4,
+    "es": 5,
     "in": 5,
     "cn": 4
   },
   "quality": {
-    "fixed": 4,
+    "fixed": 0,
     "rejected": 0,
     "quizReplaced": 0
   },
   "calls": 10,
   "apiCalls": {
-    "gemini-flash-latest": 28,
-    "gemini-flash-lite-latest": 8,
-    "gemini-omni-1.2-flash": 1,
-    "gemini-omni-1.1-flash": 1,
-    "gemini-3.8-flash": 1,
-    "gemini-3.7-flash": 1
+    "gemini-flash-latest": 23,
+    "gemini-flash-lite-latest": 4
   },
   "quotaErrors": {
-    "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20",
-    "gemini-omni-1.2-flash": "generate_content_free_tier_input_token_count, GenerateContentInputTokensPerModelPerMinute-FreeTier, limite 0",
-    "gemini-omni-1.1-flash": "generate_content_free_tier_input_token_count, GenerateContentInputTokensPerModelPerMinute-FreeTier, limite 0",
-    "gemini-3.8-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
+    "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
     "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "gemini-omni-1.2-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-omni-1.1-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-3.8-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+    "gemini-flash-lite-latest": "JSONDecodeError: Expecting property name enclosed in double quotes: line 155 column 5 (char 4370)"
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -68,23 +58,17 @@
     "en": 30,
     "es": 30,
     "hi": 30,
-    "zh": 17
+    "zh": 43
   },
   "untranslated": {
     "en": 0,
     "es": 0,
     "hi": 0,
-    "zh": 13
+    "zh": 0
   },
   "candidates": {
-    "tech": 408,
-    "finance": 203
+    "tech": 311,
+    "finance": 137
   },
-  "errors": [
-    "réponse invalide (The Verge) : {\"i\": 2, \"title\": \"Matic prepare un robot dote de bras\", \"fact\": \"Le fabricant du robot aspirateur Matic developpe un robot domestique dote de deux bras, d'une ",
-    "réponse invalide (Frandroid) : {\"i\": 3, \"title\": \"Samsung et la detection du sommeil sans capteur\", \"fact\": \"Samsung prepare une fonctionnalite de detection du sommeil pour ses futurs ecouteu",
-    "réponse invalide (Hipertextual) : {\"i\": 10, \"title\": \"Les photos modifiees par l'intelligence artificielle\", \"fact\": \"La modification de photos par intelligence artificielle peut modifier les so",
-    "réponse invalide (IT Home) : {\"i\": 11, \"title\": \"Huawei vise un chiffre d'affaires record en 2026\", \"fact\": \"Huawei prevoit de depasser le cap historique des mille milliards de yuans de chi",
-    "réponse invalide (cnBeta) : {\"i\": 12, \"title\": \"La puce Intel Core Ultra 9 se montre sur Geekbench\", \"fact\": \"La nouvelle puce haut de gamme Core Ultra 9 d'Intel est apparue dans la base d"
-  ]
+  "errors": []
 }
