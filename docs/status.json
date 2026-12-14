@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-13T01:10:53Z",
+  "ranAt": "2026-12-14T00:54:35Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -16,28 +16,28 @@
     "finance": 16
   },
   "byRegion": {
-    "fr": 8,
-    "en": 8,
+    "fr": 15,
+    "en": 3,
     "es": 5,
-    "in": 5,
-    "cn": 4
+    "in": 1,
+    "cn": 6
   },
   "quality": {
     "fixed": 0,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 10,
+  "calls": 17,
   "apiCalls": {
-    "gemini-flash-latest": 23,
-    "gemini-flash-lite-latest": 4
+    "gemini-flash-latest": 29,
+    "gemini-flash-lite-latest": 10
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
     "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "JSONDecodeError: Expecting property name enclosed in double quotes: line 155 column 5 (char 4370)"
+    "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -55,10 +55,10 @@
   ],
   "totalCards": 200,
   "translated": {
-    "en": 30,
-    "es": 30,
-    "hi": 30,
-    "zh": 43
+    "en": 29,
+    "es": 29,
+    "hi": 29,
+    "zh": 29
   },
   "untranslated": {
     "en": 0,
@@ -67,8 +67,8 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 311,
-    "finance": 137
+    "tech": 256,
+    "finance": 85
   },
   "errors": []
 }
