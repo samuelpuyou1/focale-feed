@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-16T04:19:19Z",
+  "ranAt": "2026-12-17T15:49:07Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,8 +12,8 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 16,
-    "finance": 14
+    "tech": 9,
+    "finance": 21
   },
   "byRegion": {
     "fr": 8,
@@ -23,20 +23,20 @@
     "cn": 4
   },
   "quality": {
-    "fixed": 4,
+    "fixed": 1,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 8,
+  "calls": 7,
   "apiCalls": {
-    "gemini-flash-latest": 29,
-    "gemini-flash-lite-latest": 7
+    "gemini-flash-latest": 33,
+    "gemini-flash-lite-latest": 24
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
-    "gemini-flash-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
     "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   "availableModels": [
@@ -67,8 +67,16 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 464,
-    "finance": 198
+    "tech": 474,
+    "finance": 246
   },
-  "errors": []
+  "errors": [
+    "réponse invalide (IT Home) : {\"i\": 2, \"title\": \"Xiaomi integre de nouveaux modes photo a son OS\", \"fact\": \"Xiaomi a lance une nouvelle version beta de son systeme d'exploitation avec l'arri",
+    "réponse invalide (cnBeta) : {\"i\": 3, \"title\": \"Audition tendue pour le ministre americain du Commerce\", \"fact\": \"Le ministre americain du Commerce a participe a une audition parlementaire ",
+    "réponse invalide (The Verge) : {\"i\": 5, \"title\": \"Alerte sur la fin de la messagerie chiffree par l'IA\", \"fact\": \"La presidente d'une fondation de messagerie securisee estime que l'intelligen",
+    "réponse invalide (Frandroid) : {\"i\": 8, \"title\": \"L'iPhone 20 Pro sans tiroir pour carte SIM physique\", \"fact\": \"Le futur telephone haut de gamme d'Apple pourrait abandonner totalement le lec",
+    "réponse invalide (01net) : {\"i\": 9, \"title\": \"Google deploie une IA pour securiser son navigateur\", \"fact\": \"Google a integre un systeme d'intelligence artificielle nomme Titanium pour an",
+    "réponse invalide (Ars Technica) : {\"i\": 10, \"title\": \"Un implant cerebral hybride pour soigner Parkinson\", \"fact\": \"Une entreprise concoit un dispositif medical innovant associant des cellules v",
+    "réponse invalide (Engadget) : {\"i\": 11, \"title\": \"Bilan et perspectives pour les nouveautes d'Apple\", \"fact\": \"La marque a diversifie ses gammes recemment et prepare de nouvelles evolutions "
+  ]
 }
