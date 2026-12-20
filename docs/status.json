@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-19T14:59:25Z",
+  "ranAt": "2026-12-20T15:15:08Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,31 +12,32 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 14,
-    "finance": 16
+    "tech": 13,
+    "finance": 17
   },
   "byRegion": {
-    "fr": 10,
-    "en": 7,
-    "es": 5,
-    "in": 4,
-    "cn": 4
+    "fr": 11,
+    "en": 2,
+    "es": 6,
+    "in": 5,
+    "cn": 6
   },
   "quality": {
     "fixed": 0,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 9,
+  "calls": 19,
   "apiCalls": {
-    "gemini-flash-latest": 32,
-    "gemini-flash-lite-latest": 6
+    "gemini-flash-latest": 42,
+    "gemini-flash-lite-latest": 21
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
-    "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+    "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-flash-lite-latest": "JSONDecodeError: Expecting ',' delimiter: line 36 column 5 (char 889)"
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -52,12 +53,12 @@
     "gemini-2.5-flash-lite",
     "gemini-2.5-flash"
   ],
-  "totalCards": 188,
+  "totalCards": 194,
   "translated": {
-    "en": 29,
-    "es": 44,
-    "hi": 29,
-    "zh": 29
+    "en": 30,
+    "es": 30,
+    "hi": 30,
+    "zh": 30
   },
   "untranslated": {
     "en": 0,
@@ -66,8 +67,15 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 471,
-    "finance": 183
+    "tech": 328,
+    "finance": 122
   },
-  "errors": []
+  "errors": [
+    "réponse invalide (IT Home) : {\"i\": 8, \"title\": \"Tensions autour des restrictions de recherche chez Anthropic\", \"fact\": \"Anthropic interdit l'utilisation de son modèle Claude Opus pour la re",
+    "réponse invalide (01net) : {\"i\": 4, \"title\": \"Tetris utilise pour pieger des intelligences artificielles\", \"fact\": \"Des chercheurs ont integre six jeux video, dont Tetris, dans un reseau ",
+    "réponse invalide (Journal du Geek) : {\"i\": 5, \"title\": \"Apple modifie sa strategie sur la maison connectee\", \"fact\": \"Apple a choisi de s'impliquer davantage dans la conception de ses accessoires d",
+    "réponse invalide (IT Home) : {\"i\": 6, \"title\": \"Des robots fabriquent des robots aupres de Pekin\", \"fact\": \"Le centre d'innovation en robotique de Pekin a mis en place une chaine ou des mac",
+    "réponse invalide (Presse-citron) : {\"i\": 8, \"title\": \"Le rachat de SFR signe par Bouygues, Free et Orange\", \"fact\": \"Bouygues Telecom, Free et Orange ont signe un projet conjoint pour racheter l'",
+    "réponse invalide (Numerama) : {\"i\": 9, \"title\": \"Mistral lance sa nouvelle generation de modeles\", \"fact\": \"L'entreprise Mistral a diffuse ses modeles Nano et Flash regroupes sous la designa"
+  ]
 }
