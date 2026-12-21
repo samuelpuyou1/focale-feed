@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-20T15:15:08Z",
+  "ranAt": "2026-12-21T18:57:23Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -10,34 +10,47 @@
     "gemini-3.6-flash",
     "gemini-3.5-flash-lite"
   ],
-  "newCards": 30,
+  "newCards": 29,
   "byTopic": {
-    "tech": 13,
-    "finance": 17
+    "tech": 10,
+    "finance": 19
   },
   "byRegion": {
-    "fr": 11,
-    "en": 2,
-    "es": 6,
-    "in": 5,
-    "cn": 6
+    "fr": 7,
+    "en": 8,
+    "es": 4,
+    "in": 6,
+    "cn": 4
   },
   "quality": {
-    "fixed": 0,
+    "fixed": 1,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 19,
+  "calls": 14,
   "apiCalls": {
-    "gemini-flash-latest": 42,
-    "gemini-flash-lite-latest": 21
+    "gemini-flash-latest": 40,
+    "gemini-flash-lite-latest": 25,
+    "gemini-omni-1.2-flash": 1,
+    "gemini-omni-1.1-flash": 1,
+    "gemini-3.8-flash": 1,
+    "gemini-3.7-flash": 1,
+    "gemini-3.6-flash": 1
   },
   "quotaErrors": {
-    "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
+    "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20",
+    "gemini-omni-1.2-flash": "generate_content_free_tier_input_token_count, GenerateContentInputTokensPerModelPerMinute-FreeTier, limite 0",
+    "gemini-omni-1.1-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 0",
+    "gemini-3.8-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20",
+    "gemini-3.7-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
     "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "JSONDecodeError: Expecting ',' delimiter: line 36 column 5 (char 889)"
+    "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "gemini-omni-1.2-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-omni-1.1-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-3.8-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-3.7-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -53,12 +66,12 @@
     "gemini-2.5-flash-lite",
     "gemini-2.5-flash"
   ],
-  "totalCards": 194,
+  "totalCards": 200,
   "translated": {
-    "en": 30,
-    "es": 30,
-    "hi": 30,
-    "zh": 30
+    "en": 27,
+    "es": 27,
+    "hi": 27,
+    "zh": 27
   },
   "untranslated": {
     "en": 0,
@@ -67,15 +80,12 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 328,
-    "finance": 122
+    "tech": 434,
+    "finance": 184
   },
   "errors": [
-    "réponse invalide (IT Home) : {\"i\": 8, \"title\": \"Tensions autour des restrictions de recherche chez Anthropic\", \"fact\": \"Anthropic interdit l'utilisation de son modèle Claude Opus pour la re",
-    "réponse invalide (01net) : {\"i\": 4, \"title\": \"Tetris utilise pour pieger des intelligences artificielles\", \"fact\": \"Des chercheurs ont integre six jeux video, dont Tetris, dans un reseau ",
-    "réponse invalide (Journal du Geek) : {\"i\": 5, \"title\": \"Apple modifie sa strategie sur la maison connectee\", \"fact\": \"Apple a choisi de s'impliquer davantage dans la conception de ses accessoires d",
-    "réponse invalide (IT Home) : {\"i\": 6, \"title\": \"Des robots fabriquent des robots aupres de Pekin\", \"fact\": \"Le centre d'innovation en robotique de Pekin a mis en place une chaine ou des mac",
-    "réponse invalide (Presse-citron) : {\"i\": 8, \"title\": \"Le rachat de SFR signe par Bouygues, Free et Orange\", \"fact\": \"Bouygues Telecom, Free et Orange ont signe un projet conjoint pour racheter l'",
-    "réponse invalide (Numerama) : {\"i\": 9, \"title\": \"Mistral lance sa nouvelle generation de modeles\", \"fact\": \"L'entreprise Mistral a diffuse ses modeles Nano et Flash regroupes sous la designa"
+    "réponse invalide (ET Tech) : {\"i\": 3, \"title\": \"IndiGo Ventures investit dans NuPlay AI\", \"fact\": \"La structure IndiGo Ventures a pris une participation dans l'entreprise NuPlay AI speciali",
+    "réponse invalide (Inc42) : {\"i\": 8, \"title\": \"BharatPe valide par la banque centrale indienne\", \"fact\": \"La societe mere de BharatPe a recu l'autorisation definitive pour regrouper les pa",
+    "réponse invalide (IT Home) : {\"i\": 11, \"title\": \"AT&T verse 59 millions de dollars pour un accord\", \"fact\": \"L'operande telephonique AT&T a accepte de payer 59 millions de dollars pour clor"
   ]
 }
