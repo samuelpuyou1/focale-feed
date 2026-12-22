@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-21T18:57:23Z",
+  "ranAt": "2026-12-22T20:51:56Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -10,16 +10,16 @@
     "gemini-3.6-flash",
     "gemini-3.5-flash-lite"
   ],
-  "newCards": 29,
+  "newCards": 30,
   "byTopic": {
-    "tech": 10,
-    "finance": 19
+    "tech": 15,
+    "finance": 15
   },
   "byRegion": {
-    "fr": 7,
+    "fr": 9,
     "en": 8,
-    "es": 4,
-    "in": 6,
+    "es": 5,
+    "in": 4,
     "cn": 4
   },
   "quality": {
@@ -27,19 +27,19 @@
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 14,
+  "calls": 8,
   "apiCalls": {
-    "gemini-flash-latest": 40,
-    "gemini-flash-lite-latest": 25,
+    "gemini-flash-latest": 21,
+    "gemini-flash-lite-latest": 27,
     "gemini-omni-1.2-flash": 1,
     "gemini-omni-1.1-flash": 1,
     "gemini-3.8-flash": 1,
     "gemini-3.7-flash": 1,
-    "gemini-3.6-flash": 1
+    "gemini-3.6-flash": 2
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20",
-    "gemini-omni-1.2-flash": "generate_content_free_tier_input_token_count, GenerateContentInputTokensPerModelPerMinute-FreeTier, limite 0",
+    "gemini-omni-1.2-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 0",
     "gemini-omni-1.1-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 0",
     "gemini-3.8-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20",
     "gemini-3.7-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
@@ -50,7 +50,8 @@
     "gemini-omni-1.2-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
     "gemini-omni-1.1-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
     "gemini-3.8-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-3.7-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+    "gemini-3.7-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+    "gemini-3.6-flash": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -66,12 +67,12 @@
     "gemini-2.5-flash-lite",
     "gemini-2.5-flash"
   ],
-  "totalCards": 200,
+  "totalCards": 192,
   "translated": {
-    "en": 27,
-    "es": 27,
-    "hi": 27,
-    "zh": 27
+    "en": 30,
+    "es": 30,
+    "hi": 30,
+    "zh": 30
   },
   "untranslated": {
     "en": 0,
@@ -80,12 +81,8 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 434,
-    "finance": 184
+    "tech": 476,
+    "finance": 191
   },
-  "errors": [
-    "réponse invalide (ET Tech) : {\"i\": 3, \"title\": \"IndiGo Ventures investit dans NuPlay AI\", \"fact\": \"La structure IndiGo Ventures a pris une participation dans l'entreprise NuPlay AI speciali",
-    "réponse invalide (Inc42) : {\"i\": 8, \"title\": \"BharatPe valide par la banque centrale indienne\", \"fact\": \"La societe mere de BharatPe a recu l'autorisation definitive pour regrouper les pa",
-    "réponse invalide (IT Home) : {\"i\": 11, \"title\": \"AT&T verse 59 millions de dollars pour un accord\", \"fact\": \"L'operande telephonique AT&T a accepte de payer 59 millions de dollars pour clor"
-  ]
+  "errors": []
 }
