@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-23T16:38:11Z",
+  "ranAt": "2026-12-24T16:30:34Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,12 +12,12 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 13,
-    "finance": 17
+    "tech": 14,
+    "finance": 16
   },
   "byRegion": {
-    "fr": 8,
-    "en": 8,
+    "fr": 9,
+    "en": 7,
     "es": 5,
     "in": 5,
     "cn": 4
@@ -27,28 +27,17 @@
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 18,
+  "calls": 10,
   "apiCalls": {
-    "gemini-flash-latest": 42,
-    "gemini-flash-lite-latest": 41,
-    "gemini-omni-1.2-flash": 1,
-    "gemini-omni-1.1-flash": 1,
-    "gemini-3.8-flash": 3,
-    "gemini-3.7-flash": 3,
-    "gemini-3.6-flash": 1
+    "gemini-flash-latest": 35,
+    "gemini-flash-lite-latest": 14
   },
   "quotaErrors": {
-    "gemini-omni-1.2-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 0",
-    "gemini-omni-1.1-flash": "generate_content_free_tier_input_token_count, GenerateContentInputTokensPerModelPerMinute-FreeTier, limite 0",
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
     "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "gemini-omni-1.2-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-omni-1.1-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-3.8-flash": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "gemini-3.7-flash": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "gemini-flash-lite-latest": "JSONDecodeError: Expecting property name enclosed in double quotes: line 144 column 5 (char 7866)"
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -66,10 +55,10 @@
   ],
   "totalCards": 200,
   "translated": {
-    "en": 29,
-    "es": 29,
-    "hi": 29,
-    "zh": 29
+    "en": 30,
+    "es": 30,
+    "hi": 30,
+    "zh": 30
   },
   "untranslated": {
     "en": 0,
@@ -78,21 +67,8 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 467,
-    "finance": 195
+    "tech": 426,
+    "finance": 172
   },
-  "errors": [
-    "réponse invalide (Tech Xplore) : {\"i\": 1, \"title\": \"Une peau robotique tactile de haute precision\", \"fact\": \"Des chercheurs de l'Universite du Michigan ont concu une peau robotique capable de d",
-    "réponse invalide (Numerama) : {\"i\": 4, \"title\": \"L'iPhone Duo disponible partout en France\", \"fact\": \"L'iPhone Duo est desormais en stock dans les vingt Apple Store francais ainsi que sur In",
-    "réponse invalide (Frandroid) : {\"i\": 5, \"title\": \"Xpeng negocie une nouvelle usine en Slovenie\", \"fact\": \"Le constructeur automobile Xpeng discute avec Magna pour lancer une production pres d",
-    "réponse invalide (Engadget) : {\"i\": 8, \"title\": \"Un pendentif IA vendu mille dollars par mois\", \"fact\": \"Le pendentif intelligent de l'entreprise Friend est desormais facture a un tarif elev",
-    "réponse invalide (Journal du Geek) : {\"i\": 9, \"title\": \"Cyberattaque et fuite de donnees chez IKEA\", \"fact\": \"Des pirates ont accede aux informations personnelles de clients d'IKEA suite a une cybe",
-    "réponse invalide (Xataka) : {\"i\": 10, \"title\": \"Panne de refrigerateur a bord de l'ISS\", \"fact\": \"Un circuit externe de refrigeration de la Station spatiale internationale est tombe en pan",
-    "réponse invalide (Hipertextual) : {\"i\": 12, \"title\": \"Des elargissements de gamme en vue pour Nothing\", \"fact\": \"Une campagne video de la marque Nothing suggere l'arrivee prochaine d'un ordinate",
-    "réponse invalide (ET Tech) : {\"i\": 3, \"fact\": \"Les lunettes connectees de Meta font face a un risque d'interdiction aux Pays-Bas en raison de preoccupations liees a la vie privee.\", \"whyItM",
-    "réponse invalide (IT Home) : {\"i\": 4, \"fact\": \"Le systeme HarmonyOS de Huawei integre un emoji exclusif visible uniquement depuis un appareil de la marque.\", \"whyItMatters\": \"Cette initiati",
-    "réponse invalide (cnBeta) : {\"i\": 5, \"fact\": \"Microsoft prevoit de retirer les logiciels de securite du noyau de Windows pour ameliorer la stabilite.\", \"whyItMatters\": \"Cette modification ",
-    "réponse invalide (Tech Xplore) : {\"i\": 7, \"fact\": \"Les comportements inattendus des modeles d'intelligence artificielle d'Anthropic deviennent de plus en plus difficiles a detecter.\", \"whyItMat",
-    "réponse invalide (01net) : {\"i\": 12, \"fact\": \"Un nouveau smartphone vendu quatre-vingt-dix-neuf dollars permet de concevoir des applications mobiles grace a l'intelligence artificielle.\","
-  ]
+  "errors": []
 }
