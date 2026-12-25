@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-24T16:30:34Z",
+  "ranAt": "2026-12-25T16:35:29Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,32 +12,32 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 14,
-    "finance": 16
+    "tech": 10,
+    "finance": 20
   },
   "byRegion": {
-    "fr": 9,
+    "fr": 8,
     "en": 7,
     "es": 5,
     "in": 5,
-    "cn": 4
+    "cn": 5
   },
   "quality": {
-    "fixed": 1,
+    "fixed": 0,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 10,
+  "calls": 16,
   "apiCalls": {
-    "gemini-flash-latest": 35,
-    "gemini-flash-lite-latest": 14
+    "gemini-flash-latest": 43,
+    "gemini-flash-lite-latest": 22
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
     "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "JSONDecodeError: Expecting property name enclosed in double quotes: line 144 column 5 (char 7866)"
+    "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -67,8 +67,11 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 426,
-    "finance": 172
+    "tech": 371,
+    "finance": 144
   },
-  "errors": []
+  "errors": [
+    "réponse invalide (YourStory) : {\"i\": 3, \"title\": \"TrainRadar cartographie les trains en Inde\", \"fact\": \"La plateforme TrainRadar a ete lancee pour suivre en temps reel des milliers de service",
+    "réponse invalide (YourStory) : {\"i\": 2, \"title\": \"Le Tamil Nadu soutient treize start-up spatiales\", \"fact\": \"La région indienne du Tamil Nadu a validé un financement destiné à treize start-u"
+  ]
 }
