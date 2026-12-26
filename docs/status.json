@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-25T16:35:29Z",
+  "ranAt": "2026-12-26T15:42:15Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -16,21 +16,21 @@
     "finance": 20
   },
   "byRegion": {
-    "fr": 8,
-    "en": 7,
+    "fr": 11,
+    "en": 2,
     "es": 5,
     "in": 5,
-    "cn": 5
+    "cn": 7
   },
   "quality": {
     "fixed": 0,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 16,
+  "calls": 12,
   "apiCalls": {
-    "gemini-flash-latest": 43,
-    "gemini-flash-lite-latest": 22
+    "gemini-flash-latest": 39,
+    "gemini-flash-lite-latest": 24
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
@@ -67,11 +67,10 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 371,
-    "finance": 144
+    "tech": 264,
+    "finance": 113
   },
   "errors": [
-    "réponse invalide (YourStory) : {\"i\": 3, \"title\": \"TrainRadar cartographie les trains en Inde\", \"fact\": \"La plateforme TrainRadar a ete lancee pour suivre en temps reel des milliers de service",
-    "réponse invalide (YourStory) : {\"i\": 2, \"title\": \"Le Tamil Nadu soutient treize start-up spatiales\", \"fact\": \"La région indienne du Tamil Nadu a validé un financement destiné à treize start-u"
+    "réponse invalide (Cointelegraph) : {\"i\": 11, \"title\": \"Launchnodes quitte les validateurs Ethereum après une faille\", \"fact\": \"L'opérateur Launchnodes se retire des validateurs Ethereum suite à u"
   ]
 }
