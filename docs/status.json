@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-27T16:10:48Z",
+  "ranAt": "2026-12-28T20:01:36Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,32 +12,32 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 10,
-    "finance": 20
+    "tech": 15,
+    "finance": 15
   },
   "byRegion": {
-    "fr": 9,
-    "en": 4,
-    "es": 6,
-    "in": 5,
-    "cn": 6
+    "fr": 10,
+    "en": 8,
+    "es": 5,
+    "in": 4,
+    "cn": 3
   },
   "quality": {
     "fixed": 0,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 10,
+  "calls": 12,
   "apiCalls": {
-    "gemini-flash-latest": 35,
-    "gemini-flash-lite-latest": 19
+    "gemini-flash-latest": 34,
+    "gemini-flash-lite-latest": 11
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
     "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "JSONDecodeError: Expecting property name enclosed in double quotes: line 80 column 7 (char 2056)"
+    "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -67,10 +67,8 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 249,
-    "finance": 74
+    "tech": 361,
+    "finance": 162
   },
-  "errors": [
-    "réponse invalide (Le Monde) : {\"i\": 2, \"title\": \"Korean Air absorbe Asiana et intègre le top 20 mondial\", \"fact\": \"La compagnie aérienne Korean Air a finalisé l'acquisition de sa compatriote"
-  ]
+  "errors": []
 }
