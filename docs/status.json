@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-28T20:01:36Z",
+  "ranAt": "2026-12-29T00:12:49Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,25 +12,25 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 15,
-    "finance": 15
+    "tech": 14,
+    "finance": 16
   },
   "byRegion": {
     "fr": 10,
     "en": 8,
     "es": 5,
-    "in": 4,
-    "cn": 3
+    "in": 3,
+    "cn": 4
   },
   "quality": {
-    "fixed": 0,
+    "fixed": 6,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 12,
+  "calls": 8,
   "apiCalls": {
-    "gemini-flash-latest": 34,
-    "gemini-flash-lite-latest": 11
+    "gemini-flash-latest": 22,
+    "gemini-flash-lite-latest": 18
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
@@ -55,10 +55,10 @@
   ],
   "totalCards": 200,
   "translated": {
-    "en": 30,
-    "es": 30,
-    "hi": 30,
-    "zh": 30
+    "en": 29,
+    "es": 29,
+    "hi": 29,
+    "zh": 29
   },
   "untranslated": {
     "en": 0,
@@ -67,8 +67,20 @@
     "zh": 0
   },
   "candidates": {
-    "tech": 361,
-    "finance": 162
+    "tech": 292,
+    "finance": 136
   },
-  "errors": []
+  "errors": [
+    "réponse invalide (ET Tech) : {\"i\": 3, \"title\": \"Incident de securite sur les environnements de Mistral\", \"fact\": \"Un incident de securite a touche un nombre limite d'environnements de test ",
+    "réponse invalide (Tech Xplore) : {\"i\": 6, \"title\": \"Un outil open source pour optimiser les flux de donnees\", \"fact\": \"Un nouvel outil open source aide les pipelines de donnees a ignorer les et",
+    "réponse invalide (The Verge) : {\"i\": 7, \"title\": \"Amazon lance son nouvel ecran connecte Echo Show 16\", \"fact\": \"Amazon commercialise un nouvel ecran connecte baptise Echo Show 16 pour l'ecos",
+    "réponse invalide (Presse-citron) : {\"i\": 8, \"title\": \"Rappel de securite pour des SUV electriques Alpine\", \"fact\": \"Le constructeur automobile Alpine demande a pres de mille huit cents proprietai",
+    "réponse invalide (Numerama) : {\"i\": 9, \"title\": \"BYD offre la conduite assistee gratuite a vie en Chine\", \"fact\": \"Le constructeur BYD deploie une mise a distance pour proposer une aide a la",
+    "réponse invalide (01net) : {\"i\": 11, \"title\": \"L'avenir incertain de l'iPhone Air selon Apple\", \"fact\": \"Apple conditionnerait la perennite de sa gamme iPhone Air au succes commercial de ",
+    "réponse invalide (Le Monde) : {\"i\": 4, \"title\": \"Bercy victime d'un vol de donnees sur le cadastre\", \"fact\": \"Le ministere de l'Economie et des Finances a subi une intrusion informatique sur",
+    "réponse invalide (Cointelegraph) : {\"i\": 5, \"title\": \"Aave valide des fonds pour regler une dette liee a Kelp\", \"fact\": \"Le protocole Aave a approuve l'allocation d'une somme pouvant atteindre 63",
+    "réponse invalide (Cointelegraph) : {\"i\": 8, \"title\": \"Alerte de securite sur le portefeuille web Cashtab\", \"fact\": \"Le projet eCash a averti les utilisateurs d'une faille de securite sur son port",
+    "réponse invalide (Wallstreetcn) : {\"i\": 10, \"title\": \"Menace de taxes sur l'automobile canadienne aux USA\", \"fact\": \"Les droits de douane sur les vehicules et les pieces detachees en provenance ",
+    "réponse invalide (Cointelegraph) : {\"i\": 11, \"title\": \"Les defis de la detention autonome des cryptomonnaies\", \"fact\": \"Apres une annee marquee par des turbulences, les specialistes estiment nece"
+  ]
 }
