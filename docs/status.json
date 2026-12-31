@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-30T16:59:59Z",
+  "ranAt": "2026-12-31T17:12:19Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -18,40 +18,26 @@
   "byRegion": {
     "fr": 8,
     "en": 8,
-    "es": 5,
-    "in": 5,
+    "es": 6,
+    "in": 4,
     "cn": 4
   },
   "quality": {
-    "fixed": 0,
+    "fixed": 1,
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 13,
+  "calls": 10,
   "apiCalls": {
-    "gemini-flash-latest": 40,
-    "gemini-flash-lite-latest": 36,
-    "gemini-omni-1.2-flash": 1,
-    "gemini-omni-1.1-flash": 1,
-    "gemini-3.8-flash": 2,
-    "gemini-3.7-flash": 2,
-    "gemini-3.6-flash": 3
+    "gemini-flash-latest": 29,
+    "gemini-flash-lite-latest": 7
   },
   "quotaErrors": {
-    "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20",
-    "gemini-omni-1.2-flash": "generate_content_free_tier_input_token_count, GenerateContentInputTokensPerModelPerMinute-FreeTier, limite 0",
-    "gemini-omni-1.1-flash": "generate_content_free_tier_input_token_count, GenerateContentInputTokensPerModelPerMinute-FreeTier, limite 0",
-    "gemini-3.8-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20",
-    "gemini-3.7-flash": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
+    "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
     "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "gemini-omni-1.2-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-omni-1.1-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-3.8-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-3.7-flash": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-3.6-flash": "JSONDecodeError: Expecting ',' delimiter: line 1 column 9360 (char 9359)"
+    "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -71,31 +57,18 @@
   "translated": {
     "en": 30,
     "es": 30,
-    "hi": 30,
+    "hi": 25,
     "zh": 30
   },
   "untranslated": {
     "en": 0,
     "es": 0,
-    "hi": 0,
+    "hi": 5,
     "zh": 0
   },
   "candidates": {
-    "tech": 448,
-    "finance": 219
+    "tech": 378,
+    "finance": 193
   },
-  "errors": [
-    "réponse invalide (Tech Xplore) : {\"i\": 1, \"title\": \"Jumeaux numeriques de la Terre : l'angle mort des politiques\", \"fact\": \"L'Europe finance des copies virtuelles de la Terre pour simuler des p",
-    "réponse invalide (The Verge) : {\"i\": 2, \"title\": \"Snapchat limite le temps d'ecran des adolescents aux Etats-Unis\", \"fact\": \"Snapchat va imposer une limite quotidienne de 90 minutes pour les ",
-    "réponse invalide (Numerama) : {\"i\": 4, \"title\": \"Tesla FSD en France : l'homologation sans l'activation\", \"fact\": \"La France a valide l'utilisation du systeme d'aide a la conduite FSD de Tes",
-    "réponse invalide (01net) : {\"i\": 6, \"title\": \"Meta : des propos alarmants sur l'avenir des travailleurs\", \"fact\": \"Le responsable de l'intelligence artificielle chez Meta a predit en priv",
-    "réponse invalide (Genbeta) : {\"i\": 11, \"title\": \"Rappel de decoration de Noel chez Jysk pour presence d'amianto\", \"fact\": \"L'enseigne Jysk retire de la vente ses duendes decoratifs Larvikit",
-    "réponse invalide (ET Tech) : {\"i\": 3, \"fact\": \"La start-up MoveInSync a déposé un dossier pour introduire ses actions en bourse.\", \"whyItMatters\": \"Cette opération financière doit permettre",
-    "réponse invalide (cnBeta) : {\"i\": 5, \"fact\": \"Une rumeur affirme qu'un modèle d'intelligence artificielle a localisé l'avion du vol MH370 en quelques minutes.\", \"whyItMatters\": \"Aucune pre",
-    "réponse invalide (Tech Xplore) : {\"i\": 7, \"fact\": \"Une étude utilise des réseaux de neurones artificiels pour analyser la difficulté humaine à reconnaître des visages d'autres ethnies.\", \"whyIt",
-    "réponse invalide (The Verge) : {\"i\": 8, \"fact\": \"Le FBI enquête sur une cyberattaque ayant conduit au vol de codes sources de modèles d'intelligence artificielle de Google.\", \"whyItMatters\": ",
-    "réponse invalide (Presse-citron) : {\"i\": 9, \"fact\": \"L'entreprise SpaceX a demandé l'autorisation de déployer des satellites pour connecter la Lune à Internet.\", \"whyItMatters\": \"Après avoir couv",
-    "réponse invalide (Numerama) : {\"i\": 10, \"fact\": \"L'Autriche a voté pour le système de conduite autonome de Tesla en Europe mais maintient son interdiction sur ses routes.\", \"whyItMatters\": \"",
-    "réponse invalide (01net) : {\"i\": 12, \"fact\": \"Le site internet de l'Assemblée nationale a subi un piratage informatique et des données sensibles ont potentiellement été volées.\", \"whyItMa"
-  ]
+  "errors": []
 }
