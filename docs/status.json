@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-31T17:12:19Z",
+  "ranAt": "2027-01-01T17:24:53Z",
   "models": [
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
@@ -12,13 +12,13 @@
   ],
   "newCards": 30,
   "byTopic": {
-    "tech": 13,
-    "finance": 17
+    "tech": 12,
+    "finance": 18
   },
   "byRegion": {
-    "fr": 8,
+    "fr": 11,
     "en": 8,
-    "es": 6,
+    "es": 3,
     "in": 4,
     "cn": 4
   },
@@ -27,17 +27,16 @@
     "rejected": 0,
     "quizReplaced": 0
   },
-  "calls": 10,
+  "calls": 9,
   "apiCalls": {
-    "gemini-flash-latest": 29,
-    "gemini-flash-lite-latest": 7
+    "gemini-flash-latest": 31,
+    "gemini-flash-lite-latest": 6
   },
   "quotaErrors": {
     "gemini-flash-latest": "generate_content_free_tier_requests, GenerateRequestsPerDayPerProjectPerModel-FreeTier, limite 20"
   },
   "modelErrors": {
-    "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-    "gemini-flash-lite-latest": "HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "gemini-flash-latest": "HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
   },
   "availableModels": [
     "gemini-flash-latest",
@@ -57,18 +56,18 @@
   "translated": {
     "en": 30,
     "es": 30,
-    "hi": 25,
+    "hi": 35,
     "zh": 30
   },
   "untranslated": {
     "en": 0,
     "es": 0,
-    "hi": 5,
+    "hi": 0,
     "zh": 0
   },
   "candidates": {
-    "tech": 378,
-    "finance": 193
+    "tech": 344,
+    "finance": 143
   },
   "errors": []
 }
